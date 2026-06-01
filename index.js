@@ -21,6 +21,6 @@ fs.readdirSync("./src/events").forEach(file => {
     } else {
         console.log(`Evento inválido: ${file}`);
     }
-}); // <-- ESTE FECHAMENTO
+});
 
 client.login(process.env.TOKEN);
